@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Cite the preprint with its version. See AI_USE.md for contributions and review status."
+type: software
+title: "Fastness of linear register programs and the price of missing a cut (proofs and reproducibility files)"
+authors:
+- family-names: Nunley
+  given-names: Joshua
+version: 0.1.0
+date-released: '2026-12-18'
+repository-code: https://github.com/joshnunley/linear-register-complexity
+keywords:
+- "memoryless computation"
+- "in situ computation"
+- "linear register complexity"
+- "GL(n,q) fastness"
+- "Cameron–Fairbairn–Gadouleau Conjecture 2.4"
+- "procedural complexity"
+- "permutation groups"
+- "rank-one update"
+- "linear circuits"
+- "sequentialization"
+- "confusion graph"
+- "scratch space"
+- "Lean 4"
+preferred-citation:
+  type: unpublished
+  title: "Fastness of linear register programs and the price of missing a cut"
+  authors:
+  - family-names: Nunley
+    given-names: Joshua
+  year: 2026
+  version: 0.1.0
+  notes: "Research preprint with substantial AI assistance. See AI_USE.md."
+  url: https://github.com/joshnunley/linear-register-complexity/blob/v0.1.0/paper/paper.pdf

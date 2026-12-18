@@ -1,0 +1,9 @@
+check_linear_instructions.py
+Rectangular and block programs, 100 replays over Q and four prime fields
+Staggered swaps, one unit of rank loss or one scratch register for up to four tasks
+Binary two-register nonlinear enumeration, 10777 feasible of 27136 cases
+Binary three-register permutation enumeration, 2797 feasible of 7728 cases
+check_messages.py
+Two three-bit blocks swapped on 64 inputs, 1/2/3/4/5/8/9 symbols give (8, 16, 24, 32, 40, 64, 64)
+Hidden fifth bit, 1/2/3/4/5/8 symbols give (8, 16, 24, 32, 32, 32) of 64
+Replayed fixed-message programs on all inputs of 180 rectangular instances

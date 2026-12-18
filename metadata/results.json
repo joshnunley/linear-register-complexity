@@ -1,0 +1,115 @@
+{
+  "title": "Fastness of linear register programs and the price of missing a cut",
+  "short_title": "Linear register programs and cut deficits",
+  "field": "Memoryless computation",
+  "author": "Joshua Nunley",
+  "version": "0.1.0",
+  "date": "2026-12-18",
+  "status": "Research preprint. Substantial AI contribution including mathematical research and AI review. Independent human verification and peer review outstanding.",
+  "summary": "Fixed register schedules for arbitrary linear maps, fastness of the general linear group, additivity for products of linear permutations, optimal uniform success, and the exact tradeoff for any finite auxiliary alphabet.",
+  "keywords": [
+    "memoryless computation",
+    "in situ computation",
+    "linear register complexity",
+    "GL(n,q) fastness",
+    "Cameron–Fairbairn–Gadouleau Conjecture 2.4",
+    "procedural complexity",
+    "permutation groups",
+    "rank-one update",
+    "linear circuits",
+    "sequentialization",
+    "confusion graph",
+    "scratch space",
+    "Lean 4"
+  ],
+  "results": [
+    {
+      "claim": "For a linear automorphism, a fixed word permitting idle writes works with permutation instructions exactly when it works with linear permutations.",
+      "lean": "lean/RegisterFast.lean",
+      "theorem": "RegisterFast.same_schedule"
+    },
+    {
+      "claim": "Linear and arbitrary permutation instructions give equal minimum length for every linear automorphism.",
+      "lean": "lean/Fastness.lean",
+      "theorem": "RegisterFast.minimum"
+    },
+    {
+      "claim": "Allowing idle steps, a word works on a product of linear permutations exactly when its projections work.",
+      "lean": "lean/Shuffle.lean",
+      "theorem": "RegisterFast.shuffle"
+    },
+    {
+      "claim": "Minimum lengths add for products of linear permutations.",
+      "lean": "lean/Fastness.lean",
+      "theorem": "RegisterFast.additive"
+    },
+    {
+      "claim": "The image and cut inequalities characterize linear realizability on a list of subspaces.",
+      "lean": "lean/CutCriterion.lean",
+      "theorem": "Schedule.cut_criterion"
+    },
+    {
+      "claim": "Over finite fields arbitrary functions give the same exact schedules as linear programs.",
+      "lean": "lean/OptimalSuccess.lean",
+      "theorem": "Schedule.arbitrary_exact"
+    },
+    {
+      "claim": "Distance in rank is unwritable displacement rank plus worst cut excess.",
+      "lean": "lean/BestRank.lean",
+      "theorem": "Schedule.best_rank"
+    },
+    {
+      "claim": "Sharp number of uniform successes over finite fields.",
+      "lean": "lean/OptimalSuccess.lean",
+      "theorem": "Schedule.best_success"
+    },
+    {
+      "claim": "Exact tradeoff for any nonempty finite message alphabet with or without rewrites.",
+      "lean": "lean/AlphabetOptimum.lean",
+      "theorem": "Schedule.alphabet_law"
+    },
+    {
+      "claim": "Linear scratch memory attains optimal success and is reset on every input.",
+      "lean": "lean/Reset.lean",
+      "theorem": "Schedule.success_tradeoff"
+    },
+    {
+      "claim": "Uniform finite seeds equalize input-wise success for writable targets.",
+      "lean": "lean/Randomized.lean",
+      "theorem": "Schedule.equalize"
+    },
+    {
+      "claim": "Pooled rank loss uses the maximum sum of signed deficits.",
+      "lean": "lean/Pooling.lean",
+      "theorem": "Schedule.joint_max"
+    },
+    {
+      "claim": "The pooled rank loss adds both unwritable ranks to the largest combined cut deficit.",
+      "lean": "lean/Pooling.lean",
+      "theorem": "Schedule.pooled_loss"
+    },
+    {
+      "claim": "Optimal common compression of cut demands.",
+      "lean": "lean/CommonMeasurements.lean",
+      "theorem": "Schedule.common"
+    },
+    {
+      "claim": "Clique, chromatic and independence numbers of the cut confusion graph.",
+      "lean": "lean/GraphCounts.lean",
+      "theorem": "Schedule.graph_counts"
+    }
+  ],
+  "scope": "Fixed schedules with unrestricted reads over fields. Permutation programs over any field. Exact counting and arbitrary deterministic updates use finite fields. The direct product theorem concerns linear permutations. Running times and the correspondence with external conventions are explained in prose.",
+  "entry_points": {
+    "manuscript": "paper/paper.md",
+    "pdf": "paper/paper.pdf",
+    "verification": "VERIFY.md",
+    "ai_disclosure": "AI_USE.md",
+    "audit": "evidence/lean.log",
+    "examples": "evidence/examples.log"
+  },
+  "repository": "https://github.com/joshnunley/linear-register-complexity",
+  "version_url": "https://github.com/joshnunley/linear-register-complexity/tree/v0.1.0",
+  "paper_url": "https://github.com/joshnunley/linear-register-complexity/blob/v0.1.0/paper/paper.pdf",
+  "review_url": "https://github.com/joshnunley/linear-register-complexity/blob/v0.1.0/AI_USE.md"
+}

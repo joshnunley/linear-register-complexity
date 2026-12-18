@@ -1,0 +1,83 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking RegModel.lean
+'Schedule.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.linear_split' depends on axioms: [propext, Quot.sound]
+Checking RegisterFast.lean
+'RegisterFast.fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisterFast.subprogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisterFast.same_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisterFast.arbitrary_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisterFast.permutations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisterFast.three_writes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisterFast.two_writes_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Flags.lean
+'Schedule.two_flags' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Shuffle.lean
+'RegisterFast.shuffle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CutDimensions.lean
+'Schedule.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.strict_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Fastness.lean
+'RegisterFast.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RegisterFast.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RankOneWrites.lean
+'Schedule.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Simultaneous.lean
+'Schedule.refine_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CutCriterion.lean
+'Schedule.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.cut_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RegisterLoss.lean
+'Schedule.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.rank_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Agreement.lean
+'Schedule.one_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.attainable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BestRank.lean
+'Schedule.best_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.size_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CommonMeasurements.lean
+'Schedule.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CutPacking.lean
+'Schedule.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OptimalSuccess.lean
+'Schedule.best_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.arbitrary_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Memory.lean
+'Schedule.memory_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MemoryCost.lean
+'Schedule.memory_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.memory_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Pooling.lean
+'Schedule.simultaneous_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.joint_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.pooled_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Reset.lean
+'Schedule.optimal_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.success_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Alphabet.lean
+'Schedule.fixed_dynamic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.dynamic_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AlphabetUpper.lean
+'Schedule.coarsen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.dynamic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Offsets.lean
+'Schedule.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CosetPrograms.lean
+'Schedule.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.complement_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AlphabetOptimum.lean
+'Schedule.alphabet_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.alphabet_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Confusion.lean
+'Schedule.graph_spaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Randomized.lean
+'Schedule.equalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.worst_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schedule.unwritable' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GraphCounts.lean
+'Schedule.graph_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 27 modules and 54 axiom reports.
